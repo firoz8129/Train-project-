@@ -1,0 +1,29 @@
+div{
+    color: antiquewhite;
+    text-align: center;
+    margin-left: 350px;
+    margin-right: 250px;
+    margin-top: 50px;
+    border-radius: 15px;
+    border: gray;
+    font-size: larger;
+   
+     
+}
+#button{
+    background-color: cadetblue;
+    margin-bottom: 15px;
+    text-align: center;
+    border-radius: 7px;
+    width: 120px;
+
+
+}
+body{
+    background-image: url(canadian-pacific-train-coming-round-the-bend-in-winter.webp);
+ background-position: center;
+ background-size: cover;
+ background-repeat: no-repeat;
+color: rgb(1, 1, 12);    
+    
+}
